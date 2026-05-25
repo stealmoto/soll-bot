@@ -4,7 +4,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import os
 
-TOKEN = "8092276245:AAHmJeZLts3e3Ghhai7fHPjtjHJ0cbwN9g8"
+TOKEN = os.environ.get('BOT_TOKEN')
 MY_ID = 486550604
 
 SYMBOLS = ["AAPL", "MSFT", "GOOGL", "TSLA", "NVDA", "RMS.PA", "EEFT", "SPOT", "1810.HK", "MPCC.OL", "MCD", "TTE", "SAP.DE", "MC.PA"]
